@@ -1,0 +1,26 @@
+# Core
+numpy
+pandas
+pyarrow
+scipy
+
+# Modeling
+scikit-learn
+statsmodels
+xgboost
+lifelines
+scikit-survival
+
+# Data access / macro
+fredapi
+requests
+
+# Notebooks & viz
+jupyterlab
+matplotlib
+seaborn
+
+# Quality
+pytest
+black
+ruff

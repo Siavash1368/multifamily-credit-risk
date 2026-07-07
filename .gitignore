@@ -1,0 +1,35 @@
+# ---- Data (MFLPD is non-redistributable; processed is regenerable) ----
+data/raw/
+data/processed/
+*.db
+*.sqlite
+*.parquet
+*.feather
+
+# ---- Large serialized model artifacts ----
+*.joblib
+*.pkl
+*.pickle
+models/**/*.bin
+
+# ---- Secrets & credentials ----
+.env
+*.pem
+*.key
+credentials*.json
+
+# ---- Python ----
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
+*.egg-info/
+build/
+dist/
+
+# ---- OS / editor ----
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
