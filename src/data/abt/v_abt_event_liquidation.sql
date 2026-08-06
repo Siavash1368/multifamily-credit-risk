@@ -1,0 +1,1 @@
+CREATE VIEW metadata.v_abt_event_liquidation AS SELECT * FROM metadata.mflpd_attribute_dictionary WHERE (lifecycle_bucket = 'EVENT_LIQUIDATION') ORDER BY source_file, source_position;

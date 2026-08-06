@@ -1,0 +1,1 @@
+CREATE VIEW metadata.v_abt_static_acquisition AS SELECT * FROM metadata.mflpd_attribute_dictionary WHERE (lifecycle_bucket = 'STATIC_ACQUISITION') ORDER BY source_file, source_position;

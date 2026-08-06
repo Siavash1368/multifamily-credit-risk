@@ -1,0 +1,1 @@
+CREATE VIEW dscr AS SELECT "Loan Number" AS loan_number, "Year" AS "year", "Year DSCR" AS year_dscr FROM dscr_annual;

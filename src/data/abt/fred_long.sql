@@ -1,0 +1,1 @@
+CREATE VIEW fred_long AS SELECT series_id, CAST(date AS DATE) AS obs_date, COALESCE("value", value_1, value_2, value_3, value_4, value_5, value_6, value_7, value_8, value_9, value_10) AS obs_value FROM fred WHERE (COALESCE("value", value_1, value_2, value_3, value_4, value_5, value_6, value_7, value_8, value_9, value_10) IS NOT NULL);

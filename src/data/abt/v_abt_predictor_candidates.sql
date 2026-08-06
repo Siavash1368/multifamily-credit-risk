@@ -1,0 +1,1 @@
+CREATE VIEW metadata.v_abt_predictor_candidates AS SELECT * FROM metadata.mflpd_attribute_dictionary WHERE (predictor_policy NOT IN ('JOIN_KEY_ONLY', 'EXCLUDE_FROM_MODEL', 'TARGET_OR_OUTCOME_ONLY', 'MONTHLY_TIME_KEY', 'ANNUAL_TIME_KEY')) ORDER BY source_file, source_position;

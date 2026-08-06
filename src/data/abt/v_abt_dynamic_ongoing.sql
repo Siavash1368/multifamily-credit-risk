@@ -1,0 +1,1 @@
+CREATE VIEW metadata.v_abt_dynamic_ongoing AS SELECT * FROM metadata.mflpd_attribute_dictionary WHERE (lifecycle_bucket = 'DYNAMIC_ONGOING') ORDER BY source_file, source_position;
