@@ -1,0 +1,27 @@
+{
+  "object_id": "t2_p2_competing_risks",
+  "version": "1.0",
+  "architecture": "three cause-specific discrete-time logits, shared risk set",
+  "events": {
+    "D": 835,
+    "P": 37963,
+    "M": 4185
+  },
+  "cif_d_age12": {
+    "empirical_AJ": 0.0164,
+    "model": 0.0165,
+    "single_risk_km": 0.0321
+  },
+  "key_findings": [
+    "past_balloon D+1.30/P-1.16 selection pair",
+    "era flips GFC D+1.8/P-1.0; 2023-25 P-1.29",
+    "ever_sdq D+4.66/P-0.25 censoring-independence violated",
+    "dscr flat for P: prepay = clock+incentive",
+    "is_arm CIF flip (CS +0.16 / CIF -0.59)"
+  ],
+  "caveats": [
+    "frozen TVCs in forward paths (T2.P3 repairs)",
+    "era dial set to reference in projection (scenario input)",
+    "h_M near-deterministic by design"
+  ]
+}

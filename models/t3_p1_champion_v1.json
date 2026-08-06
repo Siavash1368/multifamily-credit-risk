@@ -1,0 +1,6 @@
+{
+  "object_id": "t3_p1_marginal_lgd",
+  "version": "1.0",
+  "architecture": "two_part: gates + beta_probit_spline",
+  "severity_loglik": 102.56651715128774
+}

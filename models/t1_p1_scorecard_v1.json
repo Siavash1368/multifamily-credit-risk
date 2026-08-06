@@ -1,0 +1,36 @@
+{
+  "object_id": "t1_p1_origination_scorecard",
+  "version": "1.0",
+  "label": "terminal default within 5y of acquisition; eligible acq \u2264 2020",
+  "book": {
+    "loans": 55906,
+    "defaults_5y": 413,
+    "rate": 0.0074
+  },
+  "iv_ladder": {
+    "original_interest_rate": 1.428,
+    "underwritten_dscr": 1.374,
+    "loan_acquisition_ltv": 1.074,
+    "log_upb": 0.32,
+    "has_io": 0.018,
+    "is_subordinate": 0.013,
+    "is_dus": 0.004,
+    "is_arm": 0.0,
+    "has_balloon": 0.0
+  },
+  "champion": {
+    "type": "WOE logit (optbinning, monotone constraints)",
+    "cv_auc": 0.866,
+    "in_sample_auc": 0.867
+  },
+  "challenger": {
+    "type": "LGBM raw",
+    "cv_auc": 0.863
+  },
+  "verdict": "explainability cost = 0; scorecard stands",
+  "caveats": [
+    "vintage confound inflates IV/AUC (P4 arbitrates)",
+    "binning fitted on full book (symmetric optimism)",
+    "rate = regime smuggler; peak compression 0.40 at 2008"
+  ]
+}

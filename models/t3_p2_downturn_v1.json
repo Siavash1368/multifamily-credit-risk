@@ -1,0 +1,27 @@
+{
+  "object_id": "t3_p2_downturn_lgd",
+  "version": "1.0",
+  "architecture": "p1_loan_design + era_factor(3) + scenario_bridge",
+  "gamma_hat": {
+    "pre_gfc": -0.456,
+    "gfc_2016_22_ref": 0.0,
+    "era_2023_25": 0.47
+  },
+  "bridge": {
+    "anchor_gamma": 0.47,
+    "realized_cre_log_decline": -0.22,
+    "dfast_adverse_cre_log_decline": -0.442,
+    "stress_scale": 2.01
+  },
+  "downturn_lgd": {
+    "baseline": 0.465,
+    "adverse_floor": 0.642,
+    "adverse_scaled": 0.793
+  },
+  "decisions": "D-11, D-12",
+  "limitations": [
+    "residential_commercial_divergence",
+    "linear_bridge_overlay",
+    "within_era_wiggle_unmodeled"
+  ]
+}

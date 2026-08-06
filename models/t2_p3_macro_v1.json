@@ -1,0 +1,25 @@
+{
+  "object_id": "t2_p3_macro_hazards",
+  "version": "1.0",
+  "dial": {
+    "h_D": "fit_B macro block (unemp_change_2y, rate_change_2y, rent_infl_2y, vacancy_level)",
+    "h_P": "era overlay (adverse = GFC level) - Route A",
+    "h_M": "clock only"
+  },
+  "closure_results": {
+    "P_side": "FAILED x2 (year-grain macro; refi_incentive burnout+YM) - documented",
+    "D_side": "macro alone llf -3553 vs eras -3547; era_gfc 1.82 -> 1.12"
+  },
+  "scenario_cif_4y": {
+    "baseline": 0.0037,
+    "adverse": 0.0058,
+    "multiplier": 1.56
+  },
+  "caveats": [
+    "4y DFAST horizon",
+    "vacancy held flat",
+    "rent proxy = CPI",
+    "h_P overlay not estimated",
+    "rent_infl unstable with eras (fit C)"
+  ]
+}

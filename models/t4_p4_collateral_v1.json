@@ -1,0 +1,41 @@
+{
+  "object_id": "t4_p4_foreclosure_value",
+  "version": "1.0",
+  "coverage": {
+    "foreclosure_value": 812,
+    "sale_price": 616,
+    "of_defaults": 835
+  },
+  "appraisal_quality": {
+    "median_sale_to_appraisal": 1.0,
+    "p25": 0.821,
+    "p75": 1.155
+  },
+  "collateral_coverage": {
+    "median_rho_appraisal": 0.774,
+    "median_rho_sale": 0.715
+  },
+  "incremental": {
+    "pseudo_r2_base": 0.1652,
+    "pseudo_r2_with_rho": 0.5817,
+    "rho_coef": -1.505,
+    "rho_z": -10.59
+  },
+  "ltv_reconciliation": {
+    "origination_ltv_coef": -0.0037,
+    "origination_z": -0.89,
+    "contemporaneous_rho_coef": -1.505
+  },
+  "loss_sharing_wedge": {
+    "no_sharing": -0.805,
+    "pari_passu": -0.625,
+    "standard_dus": -0.593
+  },
+  "circularity": {
+    "exact_matches": 0.006,
+    "gap_median_share_ead": 0.095,
+    "rho_gap_spearman": 0.415,
+    "verdict": "partial - R2 inflated"
+  },
+  "use_case": "ex-post explanation and in-foreclosure reserving only; not forward-looking severity"
+}

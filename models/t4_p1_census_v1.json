@@ -1,0 +1,45 @@
+{
+  "object_id": "t4_p1_dscr_dynamics",
+  "version": "1.0",
+  "statement_file": {
+    "table": "dscr",
+    "rows": 303073,
+    "loans": 57569,
+    "coverage_share": 0.795,
+    "years": [
+      2007,
+      2026
+    ],
+    "cadence_annual_share": 0.993
+  },
+  "missingness_solved": "uncovered loans 41.5% subordinate vs 0.1% covered \u2014 supplemental liens report under the senior loan",
+  "process": {
+    "ar1_rho": 0.939,
+    "ar1_r2": 0.8,
+    "long_run_mean": 2.36,
+    "change_median": 0.04,
+    "change_p5": -0.52
+  },
+  "breach_gradient": {
+    "1.00-1.10": 0.232,
+    "1.10-1.25": 0.1075,
+    "1.25-1.50": 0.0339,
+    "1.50-2.00": 0.0114,
+    "2.00+": 0.0038
+  },
+  "cure_rate": 0.421,
+  "decay": {
+    "ratio_median_age1": 1.097,
+    "ratio_median_age15": 1.198,
+    "ratio_p10_age1": 0.776,
+    "ratio_p10_age15": 0.488,
+    "below_1_age1": 0.052,
+    "below_1_age15": 0.117
+  },
+  "current_stress": "below-1.0x stock 3.8% (2016) -> 6.3% (2024), by accumulation",
+  "scope_verdict": {
+    "T4.P2": "GREEN state model",
+    "T4.P3": "GREEN occupancy",
+    "T4.P4": "AMBER foreclosure-value severity cross-check"
+  }
+}

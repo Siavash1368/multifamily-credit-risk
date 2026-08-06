@@ -1,0 +1,38 @@
+{
+  "object_id": "t4_p2b_absorbing_chain",
+  "version": "1.0",
+  "construction": "5 DSCR bands + 3 absorbing exits; censored dropped (11.5%) and rescaled",
+  "lifetime_pd_by_band": {
+    "<1.0": 0.038,
+    "1.0-1.25": 0.0186,
+    "1.25-1.5": 0.0117,
+    "1.5-2.0": 0.008,
+    "2.0+": 0.0055
+  },
+  "expected_years_by_band": {
+    "<1.0": 11.19,
+    "1.0-1.25": 11.34,
+    "1.25-1.5": 11.18,
+    "1.5-2.0": 10.87,
+    "2.0+": 10.54
+  },
+  "gradient": {
+    "annual_breach": "61x",
+    "lifetime_default": "7x"
+  },
+  "agreement": {
+    "t4_book_weighted": 0.0095,
+    "t2_cif_plateau": 0.0165,
+    "ratio": 0.58
+  },
+  "era_split": {
+    "lifetime_pd_2023_vs_quiet": "3.2x",
+    "expected_years_quiet": 8.9,
+    "expected_years_2023": 13.6
+  },
+  "caveats": [
+    "time-homogeneous: no age dimension, cannot represent the balloon wall; B_default likely understates",
+    "statement book excludes pre-2007 loans and subordinate liens",
+    "2023+ chain rests on 3 years and few defaults"
+  ]
+}

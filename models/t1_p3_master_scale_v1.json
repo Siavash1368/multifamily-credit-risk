@@ -1,0 +1,42 @@
+{
+  "object_id": "t1_p3_master_scale",
+  "version": "1.0",
+  "n_grades": 6,
+  "labels": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E",
+    "F"
+  ],
+  "ratio_g": 3.16,
+  "score_edges": [
+    0.0,
+    0.00018748918938251314,
+    0.0005926993001473326,
+    0.0018736678181398253,
+    0.005923123398087671,
+    0.018724445416266146,
+    1.0
+  ],
+  "cif_edges": [
+    0.0,
+    0.0005249697302710367,
+    0.0016595580404125312,
+    0.0052462698907915105,
+    0.016584745514645477,
+    0.052428447165545206,
+    1.0
+  ],
+  "cif_alignment": "score edges x 2.8 (book-mean ratio)",
+  "calibration": {
+    "monotone": true,
+    "grade_A": "0/5771",
+    "grade_F": {
+      "predicted": 0.0358,
+      "realized": 0.0369
+    }
+  },
+  "history": "7-grade draft had B-C inversion (2 loans' difference) -> merged"
+}

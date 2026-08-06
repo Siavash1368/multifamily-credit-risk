@@ -1,0 +1,44 @@
+{
+  "object_id": "t2_p1_default_hazard",
+  "version": "1.0",
+  "estimator": "sm.Logit (Newton), cluster SEs by loan",
+  "n_loan_years": 498073,
+  "n_events": 835,
+  "llf": -3547.0388649551296,
+  "design_columns": [
+    "const",
+    "age_s2",
+    "age_s3",
+    "age_s4",
+    "era_pre_gfc",
+    "era_gfc",
+    "era_2023_25",
+    "dscr_filled",
+    "dscr_missing",
+    "ever_sdq",
+    "near_balloon",
+    "past_balloon",
+    "log_upb",
+    "loan_acquisition_ltv",
+    "underwritten_dscr",
+    "has_balloon",
+    "has_io",
+    "is_subordinate",
+    "is_multifamily",
+    "is_dus",
+    "is_arm"
+  ],
+  "key_coefficients": {
+    "ever_sdq": 4.659,
+    "era_gfc": 1.824,
+    "past_balloon": 1.304,
+    "dscr_filled": -1.163,
+    "log_upb": -0.109
+  },
+  "caveats": [
+    "single_risk_PM_as_censoring",
+    "within_era_wiggle",
+    "dscr_linear_saturates_below_1x",
+    "age0_merged_partial_exposure"
+  ]
+}

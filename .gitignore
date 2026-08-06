@@ -1,6 +1,7 @@
 # ---- Data (MFLPD is non-redistributable; processed is regenerable) ----
 data/raw/
 data/processed/
+*.duckdb
 *.db
 *.sqlite
 *.parquet
@@ -33,3 +34,5 @@ dist/
 Thumbs.db
 .vscode/
 .idea/
+.jupyter/
+**/.jupyter/

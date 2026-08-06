@@ -1,0 +1,23 @@
+{
+  "object_id": "t4_p2_dscr_transitions",
+  "version": "1.0",
+  "champion": "multinomial (proportional odds rejected, LR 10,820)",
+  "oot_breach_auc": 0.842,
+  "in_sample_auc": 0.854,
+  "recalibration_scalar": 1.289,
+  "heterogeneity": {
+    "rho_pooled": 0.822,
+    "rho_fixed_effects": 0.315,
+    "share_permanent": 0.617
+  },
+  "dial": {
+    "baseline": 0.029,
+    "adverse": 0.0362,
+    "multiple": 1.25
+  },
+  "caveats": [
+    "calibration AMBER (0.78x OOT) - relative multipliers only",
+    "base year 2024; 2025-26 reporting lag",
+    "middle-band post-2018 fragility unexplained"
+  ]
+}

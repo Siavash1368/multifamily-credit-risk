@@ -1,0 +1,29 @@
+{
+  "object_id": "t3_p4_expected_loss_engine",
+  "version": "1.0",
+  "equation": "EL = sum_t v(t) S(t-1) h_D(t) EAD(t) LGD(t)",
+  "book": {
+    "loans": 29396,
+    "upb_bn": 538.5
+  },
+  "reserve": {
+    "baseline_m": 626.6,
+    "baseline_bps": 11.6,
+    "adverse_m": 1407.7,
+    "adverse_bps": 26.1,
+    "multiplier": 2.25
+  },
+  "decomposition": {
+    "hazard_only_delta_m": 332.8,
+    "lgd_only_delta_m": 293.4,
+    "interaction_m": 154.9,
+    "interaction_pct_of_base": 24.7
+  },
+  "conventions": {
+    "horizon": 10,
+    "stress_window": "years 1-4 (DFAST)",
+    "reversion": "step to reference era at year 5",
+    "discount": "own note rate (CECL)",
+    "lgd_stress": "gamma +0.470 (anchor, not extrapolation)"
+  }
+}

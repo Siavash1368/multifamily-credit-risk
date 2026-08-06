@@ -1,0 +1,22 @@
+{
+  "object_id": "t4_p3_occupancy_signal",
+  "version": "1.0",
+  "verdict": "NO SIGNAL - field is static per loan",
+  "freshness": {
+    "consecutive_pairs": 5105138,
+    "share_changed": 0.0,
+    "loans_zero_variation": 0.995
+  },
+  "placeholders": {
+    "exactly_95": 0.3247,
+    "exactly_0": 0.0257,
+    "above_100_impossible": 35,
+    "distinct_values": 389
+  },
+  "variation": {
+    "between_loan_sd": 15.73,
+    "within_loan_sd_median": 0.0
+  },
+  "interpretation": "occupancy at acquisition, stamped on every monthly row",
+  "consequence": "T4.P2's annual transition model remains the early-warning layer"
+}

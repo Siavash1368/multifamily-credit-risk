@@ -1,0 +1,17 @@
+{
+  "object_id": "t3_p3_ead",
+  "version": "1.0",
+  "factor": "EAD(t) = scheduled_upb(...) * wedge",
+  "wedge_scalar": 1.0058,
+  "wedge_regression": {
+    "slope": 1.058,
+    "r2": 0.004,
+    "verdict": "scalar retained"
+  },
+  "book_composition": {
+    "IO_then_am": 13217,
+    "full_IO": 9277,
+    "standard": 6902
+  },
+  "ccf": 1.0
+}

@@ -1,0 +1,28 @@
+{
+  "object_id": "t1_p2_lifetime_pd",
+  "version": "1.0",
+  "architecture": "origination-only cause-specific hazards -> CIF composition",
+  "llf_gaps_vs_t2": {
+    "D": -1885,
+    "P": -4157,
+    "M": 0
+  },
+  "book_cif10": {
+    "mean": 0.0209,
+    "vs_realized": 0.0164,
+    "note": "TTC averaging"
+  },
+  "rank_agreement": {
+    "spearman_vs_scorecard": 0.746,
+    "movers_pct": 12.3,
+    "mover_signature": "non-balloon + subordinate"
+  },
+  "young_vintages": {
+    "2021": 0.0075,
+    "2022": 0.0139,
+    "2023": 0.047,
+    "2024": 0.055,
+    "2025": 0.0129
+  },
+  "prediction_flag": "2023-24 cohorts priced 2.4-2.8x book (GFC fingerprint)"
+}
